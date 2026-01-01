@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style.css">
+
+<title>Traffic Level</title>
+    <header>
+ <div class="announcement">
+            <marquee id="marqueeStyle" onmouseover="this.stop();" 
+                     onmouseout="this.start();">
+                <b>
+              Smart City Initiative, Designed for People, Powered by Innovation
+                </b>
+              </marquee>
+
+    </header>
+</head>
+
+<body>
+
+<div class="panel">
+
+  <div class="map-wrapper">
+
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=77.1%2C28.5%2C77.3%2C28.7&layer=mapnik"></iframe>
+
+
+    <div class="dropdown left">
+      <input type="checkbox" id="start">
+      <label for="start">Choose Starting Point</label>
+      <div class="menu">
+        <input type="radio" name="start-choice" id="start-home" value="home">
+        <label class="opt" for="start-home">Home</label>
+
+        <input type="radio" name="start-choice" id="start-hilite" value="hilite">
+        <label class="opt" for="start-hilite">Hilite</label>
+
+        <div class="opt disabled">Coming soon!</div>
+      </div>
+    </div>
+
+
+    <div class="dropdown right">
+      <input type="checkbox" id="end">
+      <label for="end">Choose Ending Point</label>
+      <div class="menu">
+        <input type="radio" name="end-choice" id="end-home" value="home">
+        <label class="opt" for="end-home">Home</label>
+
+        <input type="radio" name="end-choice" id="end-hilite" value="hilite">
+        <label class="opt" for="end-hilite">Hilite</label>
+
+        <div class="opt disabled">Coming soon!</div>
+      </div>
+    </div>
+
+    <a href="#" class="calc-btn" id="calcBtn">Calculate traffic levels</a>
+
+  </div>
+
+  <div class="traffic-box" id="trafficBox">
+    Traffic levels
+  </div>
+
+</div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Smart City Initiative</h3>
+                    <p>Creating a more connected, efficient, and sustainable urban environment through innovative technology and community collaboration.</p>
+                </div>
+              
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: info@smartcity.example</p>
+                
+       
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2050 Smart City Initiative. All rights reserved. | Designed for People, Powered by Innovation</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="main.js"></script>
+</body>
+</html>
